@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Video Translator",
+  "description": "A modern React application to translate YouTube videos (via URL search) or uploaded video files using the Gemini 2.5 Flash API.",
+  "requestFramePermissions": []
+}
